@@ -1,0 +1,6 @@
+/data/
+/.idea/
+*.iml
+*.class
+/out/
+/target/
